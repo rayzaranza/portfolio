@@ -6,7 +6,6 @@
   color: var(--color-content);
   font-family: var(--font-family);
   text-rendering: optimizeLegibility;
-  overflow-y: scroll;
   font-size: 110%;
 }
 

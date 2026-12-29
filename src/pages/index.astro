@@ -1,37 +1,48 @@
 ---
-import ProjectList from "@/components/ProjectList.astro";
-import aboutData from "@/data/about.json";
-import type { AboutData } from "@/data/types";
-import RootLayout from "@/layouts/RootLayout.astro";
-import { ArrowRightIcon } from "astro-feather";
-import { getCollection } from "astro:content";
-import Section from "@/layouts/Section.astro";
+import { Font } from "astro:assets";
+import "@/styles/global.css";
 import Link from "@/components/Link.astro";
-
-const { basics } = aboutData as AboutData;
-const projects = await getCollection("projects");
-const pageTitle = "Ray Zaranza | Desenvolvedor front-end · Designer de UI";
 ---
 
-<RootLayout pageTitle={pageTitle}>
-  <h1 class="visually-hidden">{pageTitle}</h1>
-  <Section>
-    <h2 slot="header">Últimos projetos</h2>
-    <Link
-      slot="action"
-      className="button bordered"
-      href="/projetos"
-      isInline={false}>Todos os projetos <ArrowRightIcon /></Link
-    >
-    <ProjectList projects={projects} variant="grid" />
-  </Section>
-  <Section>
-    <h2 slot="header">Sobre</h2>
-    <div>
-      <p>{basics.summary}</p>
-      <Link className="button bordered" href="/sobre" isInline={false}
-        >Perfil completo <ArrowRightIcon /></Link
-      >
-    </div>
-  </Section>
-</RootLayout>
+<!doctype html>
+<html lang="pt-BR" data-mode="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <Font cssVariable="--font-family" preload />
+    <title>Ray Zaranza - Product Designer</title>
+  </head>
+
+  <body>
+    <main>
+      <h1>Ray Zaranza</h1>
+      <nav class="links">
+        <Link href="https://linkedin.com/in/rayzaranza" isExternal
+          >Linkedin</Link
+        >
+        <Link href="https://github.com/rayzaranza" isExternal>GitHub</Link>
+        <Link href="mailto:ray@zaranza.com.br">Email</Link>
+      </nav>
+    </main>
+  </body>
+</html>
+
+<style>
+  main {
+    display: flex;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: var(--space-200);
+    height: 100svh;
+    text-align: center;
+  }
+
+  .links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-300);
+  }
+</style>
