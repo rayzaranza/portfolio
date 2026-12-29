@@ -1,9 +1,22 @@
 import { defineConfig, fontProviders } from "astro/config";
 import cloudflare from "@astrojs/cloudflare";
-
 import mdx from "@astrojs/mdx";
 
 export default defineConfig({
+  trailingSlash: "never",
+  prefetch: {
+    prefetchAll: true,
+  },
+  build: {
+    format: "file",
+  },
+  adapter: cloudflare({
+    imageService: {
+      build: "compile",
+      runtime: "cloudflare-binding"
+    },
+  }),
+  integrations: [mdx()],
   fonts: [
     {
       provider: fontProviders.local(),
@@ -33,18 +46,4 @@ export default defineConfig({
       },
     },
   ],
-
-  trailingSlash: "never",
-  prefetch: {
-    prefetchAll: true,
-  },
-
-  build: {
-    format: "file",
-  },
-
-  adapter: cloudflare({
-    imageService: { build: "compile", runtime: "cloudflare-binding" },
-  }),
-  integrations: [mdx()],
 });

@@ -1,14 +1,18 @@
 {
-	"compatibility_date": "2026-04-09",
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "portfolio", 
+	"compatibility_date": "2026-12-29",
 	"compatibility_flags": [
 		"global_fetch_strictly_public"
 	],
-	"name": "portfolio",
 	"main": "@astrojs/cloudflare/entrypoints/server",
 	"assets": {
 		"directory": "./dist",
 		"binding": "ASSETS"
 	},
+	"previews": {},
+	"preview_urls": true,
+	"workers_dev": true,
 	"observability": {
 		"enabled": true
 	}
