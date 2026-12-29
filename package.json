@@ -7,12 +7,13 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "lint": "biome check",
+    "lint:fix": "biome check --write",
+    "check": "astro check && pnpm lint",
+    "build": "pnpm check && astro build",
     "preview": "wrangler dev",
     "astro": "astro",
-    "check": "astro check",
-    "typegen": "wrangler types",
-    "ship": "pnpm check && pnpm build && wrangler deploy"
+    "knip": "knip"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.5.1",
@@ -24,9 +25,9 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@biomejs/biome": "2.6.12",
     "@types/node": "^26.6.12",
-    "prettier": "^3.10.3",
-    "prettier-plugin-astro": "^0.14.1",
+    "knip": "^6.59.0",
     "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@12.23.0",

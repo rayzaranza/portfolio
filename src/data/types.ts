@@ -1,4 +1,4 @@
-export interface WorkEntry {
+interface WorkEntry {
   name: string;
   roles: string[];
   startDate: string;
@@ -12,19 +12,19 @@ export interface WorkData {
   work: WorkEntry[];
 }
 
-export interface Location {
+interface Location {
   city: string;
   region: string;
   countryCode: string;
 }
 
-export interface Profile {
+interface Profile {
   network: string;
   url: string;
   username: string;
 }
 
-export interface Basics {
+interface Basics {
   name: string;
   label: string;
   image: string;

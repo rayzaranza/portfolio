@@ -1,5 +1,5 @@
-import { defineConfig, fontProviders } from "astro/config";
 import mdx from "@astrojs/mdx";
+import { defineConfig, fontProviders } from "astro/config";
 
 export default defineConfig({
   devToolbar: {
@@ -7,7 +7,7 @@ export default defineConfig({
   },
   image: {
     layout: "full-width",
-    responsiveStyles: true
+    responsiveStyles: true,
   },
   integrations: [mdx()],
   fonts: [

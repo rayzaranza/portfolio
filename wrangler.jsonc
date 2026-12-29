@@ -1,17 +1,15 @@
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "portfolio", 
-	"compatibility_date": "2026-12-29",
-	"compatibility_flags": [
-		"global_fetch_strictly_public"
-	],
-	"assets": {
-		"directory": "./dist",
-	},
-	"previews": {},
-	"preview_urls": true,
-	"workers_dev": true,
-	"observability": {
-		"enabled": true
-	}
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portfolio",
+  "compatibility_date": "2026-12-29",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "assets": {
+    "directory": "./dist"
+  },
+  "previews": {},
+  "preview_urls": true,
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  }
 }
