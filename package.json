@@ -15,24 +15,17 @@
     "ship": "pnpm check && pnpm build && wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.8",
-    "@astrojs/cloudflare": "^13.1.10",
-    "@astrojs/mdx": "^5.0.3",
-    "astro": "^6.1.7",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/cloudflare": "^13.7.0",
+    "@astrojs/mdx": "^5.0.6",
+    "astro": "^6.4.8",
     "astro-feather": "^1.0.0",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "prettier": "^3.8.3",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^0.14.1",
-    "wrangler": "^4.83.0"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "sharp",
-      "workerd"
-    ]
+    "wrangler": "^4.177.0"
   },
   "overrides": {
     "vite": "^7"
