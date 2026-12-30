@@ -13,27 +13,37 @@ export default defineConfig({
   fonts: [
     {
       provider: fontProviders.local(),
-      name: "Geologica",
-      cssVariable: "--font-family",
+      name: "Karrik",
+      cssVariable: "--font-family-heading",
       options: {
         variants: [
           {
-            src: ["./src/assets/fonts/Geologica-Bold.woff2"],
-            weight: 700,
-            style: "normal",
-            display: "swap",
-          },
-          {
-            src: ["./src/assets/fonts/Geologica-Medium.woff2"],
-            weight: 500,
-            style: "normal",
-            display: "swap",
-          },
-          {
-            src: ["./src/assets/fonts/Geologica-Regular.woff2"],
+            src: ["./src/assets/fonts/Karrik/Karrik-Regular.woff2"],
             weight: 400,
             style: "normal",
-            display: "swap",
+          },
+        ],
+      },
+    },
+    {
+      provider: fontProviders.local(),
+      name: "Karrik",
+      cssVariable: "--font-family-body",
+      options: {
+        variants: [
+          {
+            src: [
+              "./src/assets/fonts/Schibsted-Grotesk/schibsted-grotesk-latin-400-normal.woff2",
+            ],
+            weight: 400,
+            style: "normal",
+          },
+          {
+            src: [
+              "./src/assets/fonts/Schibsted-Grotesk/schibsted-grotesk-latin-400-italic.woff2",
+            ],
+            weight: 400,
+            style: "italic",
           },
         ],
       },
